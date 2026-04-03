@@ -1,4 +1,5 @@
-# 02250356_WEB101_PA1
+02250356_WEB101_PA1
+# Instagram Clone (React)
 
 ##  Project Overview
 
@@ -33,7 +34,6 @@ Each component follows the **Single Responsibility Principle**, meaning each com
 ##  Data Management
 
 All post data is stored in:
-
 ```
 src/data/postData.js
 ```
@@ -41,22 +41,19 @@ src/data/postData.js
 Data is dynamically rendered using `.map()` to display multiple posts.
 
 ##  Features Implemented
+*  UI Features
+    * Instagram-style Navbar (dark mode)
+    * Stories section with horizontal scrolling
+    * Feed layout with posts
+    * Bottom navigation bar
 
-###  UI Features
-
-* Instagram-style Navbar (dark mode)
-* Stories section with horizontal scrolling
-* Feed layout with posts
-* Bottom navigation bar
-
-###  Interactive Features
-
-* Like / Unlike posts 
-* Add comments 
-* Share posts 
-* Repost functionality 
-* Toggle comment input
-* Image & video support
+*  Interactive Features
+    * Like / Unlike posts 
+    * Add comments 
+    * Share posts 
+    * Repost functionality 
+    * Toggle comment input
+    * Image & video support
 
 ##  Responsive Design
 
@@ -91,6 +88,21 @@ The application was tested on:
 * The application focuses only on frontend functionality
 * No backend or authentication is implemented
 * Designed to demonstrate React concepts and UI replication
+
+##  Screenshots
+
+###  Home Feed
+![Home Feed](./public/screenshots/home.png)
+
+###  Like Feature
+Users can like/unlike posts dynamically.
+![Like Feature](./public/screenshots/like.png)
+
+###  Comment Section
+![Comment Section](./public/screenshots/comment.png)
+
+###  Mobile View
+![Mobile View](./public/screenshots/mobile.png)
 
 ##  Conclusion
 
